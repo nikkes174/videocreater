@@ -37,6 +37,24 @@ venv/
 # User uploads
 files/
 
+# Generated and source media: keep files locally, keep Git code-only
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.m4v
+*.gif
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.avif
+*.bmp
+*.tif
+*.tiff
+*.svg
+
 # OS / tooling
 .DS_Store
 Thumbs.db

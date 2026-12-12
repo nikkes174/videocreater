@@ -1,0 +1,133 @@
+{
+  "compositionId": "BlackPhantomMontageStories",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1623,
+  "durationSeconds": 54.1,
+  "scenes": [
+    {
+      "id": "BlackPhantomIntro",
+      "from": 0,
+      "startSeconds": 0,
+      "durationInFrames": 90,
+      "sourceDurationInFrames": 90,
+      "fadeInFrames": 0,
+      "fadeOutFrames": 6
+    },
+    {
+      "id": "BlackPhantomWebDevelopment",
+      "from": 84,
+      "startSeconds": 2.8,
+      "durationInFrames": 165,
+      "sourceDurationInFrames": 150,
+      "fadeInFrames": 6,
+      "fadeOutFrames": 6
+    },
+    {
+      "id": "BlackPhantomAutomation",
+      "from": 243,
+      "startSeconds": 8.1,
+      "durationInFrames": 165,
+      "sourceDurationInFrames": 150,
+      "fadeInFrames": 6,
+      "fadeOutFrames": 6
+    },
+    {
+      "id": "BlackPhantomEcommerce",
+      "from": 402,
+      "startSeconds": 13.4,
+      "durationInFrames": 165,
+      "sourceDurationInFrames": 150,
+      "fadeInFrames": 6,
+      "fadeOutFrames": 6
+    },
+    {
+      "id": "BlackPhantomSoftware",
+      "from": 561,
+      "startSeconds": 18.7,
+      "durationInFrames": 165,
+      "sourceDurationInFrames": 150,
+      "fadeInFrames": 6,
+      "fadeOutFrames": 6
+    },
+    {
+      "id": "BlackPhantomCarousel3D",
+      "from": 720,
+      "startSeconds": 24,
+      "durationInFrames": 480,
+      "sourceDurationInFrames": 480,
+      "fadeInFrames": 6,
+      "fadeOutFrames": 6
+    },
+    {
+      "id": "BlackPhantomDataLandscape",
+      "from": 1194,
+      "startSeconds": 39.8,
+      "durationInFrames": 195,
+      "sourceDurationInFrames": 180,
+      "fadeInFrames": 6,
+      "fadeOutFrames": 6
+    },
+    {
+      "id": "BlackPhantomFinalOutro",
+      "from": 1383,
+      "startSeconds": 46.1,
+      "durationInFrames": 120,
+      "sourceDurationInFrames": 105,
+      "fadeInFrames": 6,
+      "fadeOutFrames": 12
+    },
+    {
+      "id": "BlackPhantomQRFinal",
+      "from": 1491,
+      "startSeconds": 49.7,
+      "durationInFrames": 132,
+      "sourceDurationInFrames": 120,
+      "fadeInFrames": 12,
+      "fadeOutFrames": 0
+    }
+  ],
+  "sceneCuts": [
+    {
+      "id": "BlackPhantomWebDevelopment",
+      "frame": 84,
+      "timeSeconds": 2.8
+    },
+    {
+      "id": "BlackPhantomAutomation",
+      "frame": 243,
+      "timeSeconds": 8.1
+    },
+    {
+      "id": "BlackPhantomEcommerce",
+      "frame": 402,
+      "timeSeconds": 13.4
+    },
+    {
+      "id": "BlackPhantomSoftware",
+      "frame": 561,
+      "timeSeconds": 18.7
+    },
+    {
+      "id": "BlackPhantomCarousel3D",
+      "frame": 720,
+      "timeSeconds": 24
+    },
+    {
+      "id": "BlackPhantomDataLandscape",
+      "frame": 1194,
+      "timeSeconds": 39.8
+    },
+    {
+      "id": "BlackPhantomFinalOutro",
+      "frame": 1383,
+      "timeSeconds": 46.1
+    },
+    {
+      "id": "BlackPhantomQRFinal",
+      "frame": 1491,
+      "timeSeconds": 49.7
+    }
+  ]
+}
